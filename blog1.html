@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Details - Vetri IT Solutions</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <img src="images\vtslogo-zrKmCM12 (3).jpg" alt="Vetri IT Solutions Logo" />
+      <ul class="nav-links">
+        <li><a href="index.html">🏠 Home</a></li>
+        <li><a href="about.html">📝 About</a></li>
+        <li><a href="services.html">🌐 Services</a></li>
+        <li><a href="blog.html">📖 Blog</a></li>
+        <li><a href="contact.html">📞 Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="blog-post">
+    <article class="blog-detail" id="blog1">
+      <h1>Top Web Development Trends in 2025</h1>
+      <img src="images/Top-10-Web-Development-Trends-for-2020.png" alt="Web Development Trends">
+      <div class="blog-text">
+        <p>In 2025, web development is evolving faster than ever...</p>
+        <p><strong>AI-Powered Websites:</strong> Artificial Intelligence is making websites smarter...</p>
+        <p><strong>Progressive Web Apps:</strong> PWAs are bridging the gap between websites and mobile apps...</p>
+        <p><strong>Serverless Architecture:</strong> Developers are moving towards serverless computing...</p>
+        <p><strong>Next-Gen Frameworks:</strong> Tools like Next.js, Vue 4, and Svelte...</p>
+      </div>
+      <a href="blog.html" class="back-btn">← Back to Blog</a>
+    </article>
+    <article class="blog-detail" id="blog2" style="display:none;">
+      <h1>Cyber Security Best Practices in 2025</h1>
+      <img src="images\cyber-security-tips-1.jpg" alt="Cyber Security">
+      <div class="blog-text">
+        <p>With the rise of AI and IoT, cyber threats are also growing rapidly...</p>
+        <p><strong>Zero Trust Security:</strong> Companies are adopting a zero-trust approach to protect sensitive data.</p>
+        <p><strong>AI in Security:</strong> AI-driven systems help detect and stop cyber attacks in real time.</p>
+        <p><strong>Cloud Security:</strong> As cloud adoption grows, robust encryption and compliance are essential.</p>
+        <p><strong>Ransomware Defense:</strong> Backup strategies and threat monitoring tools are a must in 2025.</p>
+      </div>
+      <a href="blog.html" class="back-btn">← Back to Blog</a>
+    </article>
+    <article class="blog-detail" id="blog3" style="display:none;">
+      <h1>The Future of Cloud Computing in 2025</h1>
+      <img src="images\benefits-of-cloud-based-solutions.png" alt="Cloud Computing">
+      <div class="blog-text">
+        <p>Cloud computing continues to transform the digital landscape...</p>
+        <p><strong>Multi-Cloud Strategy:</strong> Organizations are increasingly using multiple cloud providers...</p>
+        <p><strong>Edge Computing:</strong> With IoT expansion, edge computing is bringing processing closer to devices.</p>
+        <p><strong>AI & Cloud Integration:</strong> Cloud platforms are embedding AI services for innovation.</p>
+        <p><strong>Sustainable Cloud:</strong> Providers are moving to green computing with renewable energy.</p>
+        <p>The future of cloud computing is about decentralization, intelligence, and sustainability...</p>
+      </div>
+      <a href="blog.html" class="back-btn">← Back to Blog</a>
+    </article>
+    <article class="blog-detail" id="blog4" style="display:none;">
+      <h1>Boosting Business with Digital Marketing</h1>
+      <img src="images\Global-Digital-Marketing-Landscape-and-ROI-1024x683.webp" alt="Digital Marketing">
+      <div class="blog-text">
+        <p>In today’s competitive market, digital marketing is the backbone of business growth.</p>
+        <p><strong>Search Engine Optimization (SEO):</strong> Helps businesses rank higher on Google, attracting more organic traffic.</p>
+        <p><strong>Social Media Marketing:</strong> Platforms like Instagram, LinkedIn, and Facebook drive brand awareness and customer engagement.</p>
+        <p><strong>Content Marketing:</strong> Blogs, videos, and infographics establish authority and attract potential customers.</p>
+        <p><strong>Email Campaigns:</strong> Personalized newsletters and promotions help retain customers.</p>
+        <p><strong>Paid Advertising:</strong> Google Ads and social ads ensure quick reach to target audiences.</p>
+        <p>Digital marketing not only boosts visibility but also builds trust and long-term customer relationships.</p>
+      </div>
+      <a href="blog.html" class="back-btn">← Back to Blog</a>
+    </article>
+
+  </section>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-section about">
+      <h3>Vetri Technology Solutions</h3>
+      <p>
+        VTS is your trusted IT service partner providing 
+        innovative solutions in web development, app development, 
+        and IT consulting.
+      </p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+    <div class="footer-section links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-section contact">
+      <h3>Contact Us</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Chennai, India</p>
+      <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+      <p><i class="fas fa-envelope"></i> info@technova.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 vetri IT Solutions | All Rights Reserved</p>
+  </div>
+</footer>
+
+  
+<script>
+   
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get("id"); 
+  document.querySelectorAll(".blog-detail").forEach(article => {
+    article.style.display = "none";
+  });
+  if (id) {
+    const selectedBlog = document.getElementById("blog" + id);
+    if (selectedBlog) {
+      selectedBlog.style.display = "block";
+    }
+  } else {
+    document.getElementById("blog1").style.display = "block";
+  }
+
+
+</script>
+</body>
+</html>
